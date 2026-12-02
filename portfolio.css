@@ -1,0 +1,52 @@
+
+@import url("style.css");
+
+/* PÁGINA DE PORTFÓLIO */
+
+.info02,
+.info03,
+.info04,
+.info05 {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#links {
+    background-color: #111;
+    padding: 12px 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+#links:hover {
+    background-color: white;
+    color: red;
+}
+
+.info08 {
+    text-align: center;
+}
+
+.imgport {
+    width: 80%;
+    max-width: 650px;
+    height: auto;
+    margin-top: 20px;
+    border: 3px solid white;
+    box-shadow: 0 0 20px white;
+    transition: 0.4s;
+}
+
+.imgport:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 30px white;
+}
+
+@media (max-width: 550px) {
+    .imgport {
+        width: 100%;
+    }
+}

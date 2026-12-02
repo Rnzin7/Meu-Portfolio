@@ -1,0 +1,86 @@
+
+p {
+    color: white;
+    font: 1rem Verdana;
+    text-align: left;
+}
+
+legend {
+    font: 1rem Verdana;
+    color: aliceblue;
+    font-weight: 100;
+}
+
+form {
+    width: 800px;
+    margin: auto 5rem auto 5rem;
+}
+
+fieldset#sexo {
+    width: 250px;
+    font: 1.3vw Verdana;
+}
+
+fieldset {
+    border: 1.5px solid;
+    margin: 20px;
+}
+
+input.btn {
+    background-color: red;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    font: 1.3vw Verdana;
+    border: none;
+}
+
+input.btn:hover {
+    background-color: darkred;
+    color: white;
+}
+
+p {
+    color: white;
+    font: 1rem Verdana;
+    text-align: left;
+}
+
+legend {
+    font: 1rem Verdana;
+    color: aliceblue;
+    font-weight: 100;
+}
+
+form {
+    width: 800px;
+    margin: auto 5rem auto 5rem;
+}
+
+fieldset#sexo {
+    width: 250px;
+    font: 1.3vw Verdana;
+}
+
+fieldset {
+    border: 1.5px solid;
+    margin: 20px;
+}
+
+input.btn {
+    background-color: red;
+    color: black;
+    padding: 10px;
+    margin: 5px;
+    font: 1.3vw Verdana;
+    border: none;
+}
+
+input.btn:hover {
+    background-color: red;
+    color: white;
+}
+
+fieldset#usuario {
+    background: url("img/palhaco.png") no-repeat 95% 95%;
+}
